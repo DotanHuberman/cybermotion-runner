@@ -1,0 +1,8 @@
+{
+  "name": "CyberMotion Runner",
+  "description": "A high-performance 3D split-screen runner game powered by real-time body tracking and Gemini AI coaching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
